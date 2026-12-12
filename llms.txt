@@ -8,7 +8,7 @@
 - [Writing](https://drlisabelisle.com/writing.html): The Bountiful Path on Substack, books in progress, companions and tools, *Our Daily Tread*, and an archive of essays and profiles published in Maine Magazine, Doximity Op-Med, and other outlets across three decades.
 - [Podcast](https://drlisabelisle.com/podcast.html): Radio Maine (video podcast) and A Healthy Conversation on Newsradio WGAN.
 - [Speaking](https://drlisabelisle.com/speaking.html): speaking topics: signature talks, past venues, formats, and how to inquire.
-- [Consulting](https://drlisabelisle.com/consulting.html): coaching and consulting for physician leaders and health systems: physician leadership coaching, executive-team facilitation and dyad alignment, AI governance in clinical settings, and virtual-care strategy. Offered through Lisa's practice, Belisle Advisory LLC; belisleadvisory.com redirects here.
+- [Consulting](https://drlisabelisle.com/consulting.html): coaching and consulting for physician leaders, health systems and health tech startups: physician leadership coaching, fractional medical leadership, executive-team facilitation and dyad alignment, AI governance in clinical settings, and virtual-care strategy. Offered through Lisa's practice, Belisle Advisory LLC; belisleadvisory.com redirects here.
 - [Making Sense of Your Health Information](https://drlisabelisle.com/records-review.html): physician consultations for individuals, provided by Dr. Lisa Belisle in her own name and separate from Belisle Advisory LLC. Two reviews: the Results Review ($750) and the Whole-Record Review ($2,250).
 - [Events](https://drlisabelisle.com/events.html): Radio Maine Live panels and the Artful Escapes conversation series at the Portland Art Gallery, plus virtual book circles.
 - [About](https://drlisabelisle.com/about.html): full biography, credentials, training, family lineage.
@@ -95,7 +95,7 @@ She does not provide a diagnosis or suggest a course of action, and she does not
 
 ## Consulting & Coaching
 
-Lisa Belisle works with physicians and health systems as a physician leadership coach and consultant. Her work is for physicians moving into and holding leadership roles, and the health systems, medical groups, executive teams, and boards they work within.
+Lisa Belisle works with physicians and health systems as a physician leadership coach and consultant. Her work is for physicians moving into and holding leadership roles, and the health systems, medical groups, health tech startups, executive teams, and boards they work within.
 
 How she works: physician leadership coaching (one-to-one, for the move from clinician to leader); team facilitation and physician-administrator dyad alignment; AI and clinical leadership (governance and leadership for AI in clinical settings, from a physician who builds AI tools herself); and virtual-care strategy (built on having led a virtual-first care company across roughly twenty states).
 
