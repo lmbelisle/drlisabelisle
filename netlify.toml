@@ -2,6 +2,9 @@
   publish = "."
   command = "node scripts/build-data.js"
 
+[build.processing.html]
+  pretty_urls = false
+
 [build.environment]
   NODE_VERSION = "20"
 
@@ -107,3 +110,749 @@
   from = "/connect"
   to = "/contact.html"
   status = 301
+
+# Never force-redirect /thank-you: the inquiry form posts there.
+# Exact paths only. A forced wildcard would also match the destination.
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/before-you-go-on-camera"
+  to = "/before-you-go-on-camera.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/coaching"
+  to = "/coaching.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/consulting"
+  to = "/consulting.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/events"
+  to = "/events.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides"
+  to = "/guides.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/inquiry"
+  to = "/inquiry.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/leader-identity"
+  to = "/leader-identity.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/als"
+  to = "/love-maine-radio/als.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/beginnings"
+  to = "/love-maine-radio/beginnings.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/caring-for-community"
+  to = "/love-maine-radio/caring-for-community.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/chartering-education"
+  to = "/love-maine-radio/chartering-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/david-driskell-artist"
+  to = "/love-maine-radio/david-driskell-artist.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/deep-blue-sea"
+  to = "/love-maine-radio/deep-blue-sea.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/designing-maine"
+  to = "/love-maine-radio/designing-maine.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/dr-betsy-johnson-mainehealth-aco"
+  to = "/love-maine-radio/dr-betsy-johnson-mainehealth-aco.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/emotional-intelligence"
+  to = "/love-maine-radio/emotional-intelligence.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/family-transitions"
+  to = "/love-maine-radio/family-transitions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/first-lady"
+  to = "/love-maine-radio/first-lady.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/fletcher-kittredge-founder-and-ceo-of-gwi"
+  to = "/love-maine-radio/fletcher-kittredge-founder-and-ceo-of-gwi.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/following-bliss"
+  to = "/love-maine-radio/following-bliss.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/gary-lawless-gulf-of-maine-books"
+  to = "/love-maine-radio/gary-lawless-gulf-of-maine-books.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/healthy-lungs"
+  to = "/love-maine-radio/healthy-lungs.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/heartfelt"
+  to = "/love-maine-radio/heartfelt.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/higher-education"
+  to = "/love-maine-radio/higher-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/index"
+  to = "/love-maine-radio/index.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/john-paul-caponigro-visual-artist"
+  to = "/love-maine-radio/john-paul-caponigro-visual-artist.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/jud-knox-ceo-of-york-hospital"
+  to = "/love-maine-radio/jud-knox-ceo-of-york-hospital.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/judy-camuso-maine-department-of-inland-fisheries-and-wildlife"
+  to = "/love-maine-radio/judy-camuso-maine-department-of-inland-fisheries-and-wildlife.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/kid-collaboration"
+  to = "/love-maine-radio/kid-collaboration.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/life-as-art"
+  to = "/love-maine-radio/life-as-art.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/lori-parham"
+  to = "/love-maine-radio/lori-parham.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/marshall-taylor"
+  to = "/love-maine-radio/marshall-taylor.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/medicine-islands-education"
+  to = "/love-maine-radio/medicine-islands-education.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/meditation"
+  to = "/love-maine-radio/meditation.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/multiple-sclerosis-understanding-hope"
+  to = "/love-maine-radio/multiple-sclerosis-understanding-hope.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/music-memory"
+  to = "/love-maine-radio/music-memory.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/nat-may"
+  to = "/love-maine-radio/nat-may.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/new-beginnings"
+  to = "/love-maine-radio/new-beginnings.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/personality-place"
+  to = "/love-maine-radio/personality-place.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/plenty"
+  to = "/love-maine-radio/plenty.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/prioritizing-peace"
+  to = "/love-maine-radio/prioritizing-peace.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/raymond-brunyanszki-camden-harbour-inn"
+  to = "/love-maine-radio/raymond-brunyanszki-camden-harbour-inn.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/shane-diamond-speak-about-it"
+  to = "/love-maine-radio/shane-diamond-speak-about-it.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/shay-stewart-bouley-black-girl-in-maine-media"
+  to = "/love-maine-radio/shay-stewart-bouley-black-girl-in-maine-media.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/summer-chapels"
+  to = "/love-maine-radio/summer-chapels.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/suzette-mcavoy-executive-director-at-the-cmca"
+  to = "/love-maine-radio/suzette-mcavoy-executive-director-at-the-cmca.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/tales-of-tragedy-triumph"
+  to = "/love-maine-radio/tales-of-tragedy-triumph.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/the-art-of-ashley-bryan"
+  to = "/love-maine-radio/the-art-of-ashley-bryan.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/the-giver"
+  to = "/love-maine-radio/the-giver.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/tracy-guerrette"
+  to = "/love-maine-radio/tracy-guerrette.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/trailblazers"
+  to = "/love-maine-radio/trailblazers.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/vanessa-seder-food-stylist-recipe-developer"
+  to = "/love-maine-radio/vanessa-seder-food-stylist-recipe-developer.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/love-maine-radio/voice"
+  to = "/love-maine-radio/voice.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/podcast"
+  to = "/podcast.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/records-review"
+  to = "/records-review.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/remembering"
+  to = "/remembering.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/speaking"
+  to = "/speaking.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/taking-stock"
+  to = "/taking-stock.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/when-a-patient-brings-an-ai-answer"
+  to = "/when-a-patient-brings-an-ai-answer.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/a-legacy-of-healing-the-belisle-familys-journey-in-medicine"
+  to = "/writing/a-legacy-of-healing-the-belisle-familys-journey-in-medicine.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/a-perfect-cup-of-tea"
+  to = "/writing/a-perfect-cup-of-tea.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/all-saints-by-the-sea"
+  to = "/writing/all-saints-by-the-sea.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/ashley-bryan"
+  to = "/writing/ashley-bryan.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/at-home-on-hawk-ridge"
+  to = "/writing/at-home-on-hawk-ridge.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/beauty-and-the-brain"
+  to = "/writing/beauty-and-the-brain.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/bigelow-laboratory"
+  to = "/writing/bigelow-laboratory.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/bill-caron-and-mainehealth-better-care-for-maine-people-through-partnerships"
+  to = "/writing/bill-caron-and-mainehealth-better-care-for-maine-people-through-partnerships.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/boothbay-wiscasset-damariscotta"
+  to = "/writing/boothbay-wiscasset-damariscotta.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/building-balance"
+  to = "/writing/building-balance.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/camp-sunshine"
+  to = "/writing/camp-sunshine.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/clams-and-community"
+  to = "/writing/clams-and-community.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/deep-blue"
+  to = "/writing/deep-blue.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/do-as-i-say-and-as-i-do"
+  to = "/writing/do-as-i-say-and-as-i-do.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/elizabeth-drucker"
+  to = "/writing/elizabeth-drucker.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/enjoying-the-royal"
+  to = "/writing/enjoying-the-royal.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/eric-hopkins"
+  to = "/writing/eric-hopkins.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/fit-tech"
+  to = "/writing/fit-tech.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/from-doctor-to-patient"
+  to = "/writing/from-doctor-to-patient.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/frozen-face-off"
+  to = "/writing/frozen-face-off.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/full-plates-full-potential"
+  to = "/writing/full-plates-full-potential.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/global-villages-51"
+  to = "/writing/global-villages-51.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/green-grass-blue-waters"
+  to = "/writing/green-grass-blue-waters.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/growing-community"
+  to = "/writing/growing-community.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/health-care-practitioners-are-human-too-why-dont-we-act-like-it"
+  to = "/writing/health-care-practitioners-are-human-too-why-dont-we-act-like-it.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/hospitality-for-all-creatures-great-and-small"
+  to = "/writing/hospitality-for-all-creatures-great-and-small.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/island-harvest"
+  to = "/writing/island-harvest.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/joan-benoit-samuelson"
+  to = "/writing/joan-benoit-samuelson.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/jon-imber-creating-art-with-als"
+  to = "/writing/jon-imber-creating-art-with-als.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/kitchen-table-wellness"
+  to = "/writing/kitchen-table-wellness.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/maine-adaptive-sports-and-recreation"
+  to = "/writing/maine-adaptive-sports-and-recreation.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/md-mph-mba-and-phd-how-my-degrees-have-informed-my-practice"
+  to = "/writing/md-mph-mba-and-phd-how-my-degrees-have-informed-my-practice.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/medicine-at-the-museum"
+  to = "/writing/medicine-at-the-museum.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/no-man-is-an-island-the-sunbeam-v-and-the-maine-seacoast-mission"
+  to = "/writing/no-man-is-an-island-the-sunbeam-v-and-the-maine-seacoast-mission.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/ogunquit"
+  to = "/writing/ogunquit.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/olympian-julia-clukeys-camp-for-girls"
+  to = "/writing/olympian-julia-clukeys-camp-for-girls.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/open-slopes"
+  to = "/writing/open-slopes.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/quisisana-summer"
+  to = "/writing/quisisana-summer.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/race-day"
+  to = "/writing/race-day.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/redefining-ideal"
+  to = "/writing/redefining-ideal.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/road-to-m-d-long-and-winding"
+  to = "/writing/road-to-m-d-long-and-winding.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/room-to-write"
+  to = "/writing/room-to-write.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/royal-river-natural-foods"
+  to = "/writing/royal-river-natural-foods.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/saint-josephs-college"
+  to = "/writing/saint-josephs-college.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/scott-horty"
+  to = "/writing/scott-horty.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/share-the-inspiration-ciee"
+  to = "/writing/share-the-inspiration-ciee.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/shawn-mclaughlin"
+  to = "/writing/shawn-mclaughlin.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/special-surfers"
+  to = "/writing/special-surfers.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/stone-mountain-arts-center"
+  to = "/writing/stone-mountain-arts-center.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/sugarloaf-charity-summit"
+  to = "/writing/sugarloaf-charity-summit.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/sugarloaf-ski-patrol"
+  to = "/writing/sugarloaf-ski-patrol.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/sun-sand-sweat-sky"
+  to = "/writing/sun-sand-sweat-sky.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/tae-chong-helping-new-mainers"
+  to = "/writing/tae-chong-helping-new-mainers.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/the-importance-of-developing-our-leadership-skills-as-clinicians"
+  to = "/writing/the-importance-of-developing-our-leadership-skills-as-clinicians.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/the-sporting-life"
+  to = "/writing/the-sporting-life.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/the-sugarloaf-way"
+  to = "/writing/the-sugarloaf-way.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/the-vital-importance-of-clinician-collaboration"
+  to = "/writing/the-vital-importance-of-clinician-collaboration.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/university-of-new-england-college-of-dental-medicine"
+  to = "/writing/university-of-new-england-college-of-dental-medicine.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing/women-in-training"
+  to = "/writing/women-in-training.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/writing"
+  to = "/writing.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/youve-asked-ai-a-health-question"
+  to = "/youve-asked-ai-a-health-question.html"
+  status = 301
+  force = true
