@@ -34,7 +34,13 @@ Sitemap: https://drlisabelisle.com/image-sitemap.xml
 # systems, is offered through her practice, Belisle Advisory LLC. This is
 # the legal and billing name; drlisabelisle.com is the front, and
 # belisleadvisory.com redirects to the consulting page
-# (https://drlisabelisle.com/consulting.html). The creative and media work
+# (https://drlisabelisle.com/consulting.html).
+# - Leadership programs for groups
+# - Team and dyad facilitation
+# - AI governance in clinical settings
+# - Virtual-care strategy
+#
+# The creative and media work
 # (Radio Maine, The Bountiful Path, A Healthy Conversation) is separate and
 # is not part of Belisle Advisory.
 
