@@ -111,6 +111,7 @@
   to = "/contact.html"
   status = 301
 
+# Never force-redirect /thank-you: the inquiry form posts there.
 # Exact paths only. A forced wildcard would also match the destination.
 [[redirects]]
   from = "/about"
@@ -481,12 +482,6 @@
 [[redirects]]
   from = "/taking-stock"
   to = "/taking-stock.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/thank-you"
-  to = "/thank-you.html"
   status = 301
   force = true
 
