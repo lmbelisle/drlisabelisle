@@ -39,8 +39,18 @@ const STATIC = [
   { path: '/writing.html',   changefreq: 'weekly',  priority: '0.9' },
   { path: '/podcast.html',   changefreq: 'weekly',  priority: '0.9' },
   { path: '/speaking.html',  changefreq: 'monthly', priority: '0.9' },
+  { path: '/consulting.html', lastmod: '2026-08-03', changefreq: 'monthly', priority: '0.9' },
+  { path: '/coaching.html', lastmod: '2026-09-19', changefreq: 'monthly', priority: '0.9' },
+  { path: '/leader-identity.html', lastmod: '2026-09-28', changefreq: 'monthly', priority: '0.8' },
+  { path: '/taking-stock.html', lastmod: '2026-09-28', changefreq: 'monthly', priority: '0.8' },
+  { path: '/before-you-go-on-camera.html', lastmod: '2026-10-07', changefreq: 'yearly', priority: '0.7' },
+  { path: '/guides.html', lastmod: '2026-10-22', changefreq: 'monthly', priority: '0.7' },
+  { path: '/records-review.html', lastmod: '2026-11-20', changefreq: 'monthly', priority: '0.9' },
+  { path: '/when-a-patient-brings-an-ai-answer.html', lastmod: '2026-10-22', changefreq: 'yearly', priority: '0.7' },
+  { path: '/youve-asked-ai-a-health-question.html', lastmod: '2026-10-22', changefreq: 'yearly', priority: '0.7' },
   { path: '/events.html',    changefreq: 'weekly',  priority: '0.9' },
   { path: '/about.html',     changefreq: 'monthly', priority: '0.9' },
+  { path: '/inquiry.html', lastmod: '2026-08-24', changefreq: 'yearly', priority: '0.8' },
   { path: '/contact.html',   changefreq: 'monthly', priority: '0.8' },
   { path: '/remembering.html', changefreq: 'monthly', priority: '0.7' },
 ];
@@ -61,7 +71,7 @@ async function main() {
   const blocks = [];
 
   for (const s of STATIC) {
-    blocks.push(urlBlock({ loc: s.path, lastmod: today, changefreq: s.changefreq, priority: s.priority }));
+    blocks.push(urlBlock({ loc: s.path, lastmod: s.lastmod || today, changefreq: s.changefreq, priority: s.priority }));
   }
 
   // Writing essays: canonical slugs + dates from selected-works.json. These are
