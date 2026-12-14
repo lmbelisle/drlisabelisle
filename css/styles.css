@@ -136,6 +136,16 @@ section.no-rule { border-bottom: none; padding-bottom: 1rem; }
 .speaking-intro-grid { display: grid; grid-template-columns: 1fr 320px; gap: 3.5rem; align-items: start; margin-bottom: 3rem; }
 .speaking-intro { font-size: 16px; color: var(--tx2); line-height: 1.85; }
 .speaking-intro-img { width: 100%; aspect-ratio: 5/4; object-fit: cover; display: block; }
+/* Speaking page: photo | video | photo, one row of equal height. Columns are
+   sized by shape (square, 16:9, square) so all three line up. */
+.stage-row { display: grid; grid-template-columns: 1fr 1.7778fr 1fr; gap: 1rem; align-items: start; }
+.stage-photo { width: 100%; height: auto; aspect-ratio: 1/1; object-fit: cover; display: block; border-radius: 4px; }
+.stage-video { position: relative; aspect-ratio: 16/9; border-radius: 4px; overflow: hidden; }
+.stage-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (max-width: 700px) {
+  .stage-row { grid-template-columns: 1fr 1fr; }
+  .stage-video { grid-column: 1 / -1; order: -1; }
+}
 .speaking-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--bd); border: 0.5px solid var(--bd); margin-bottom: 2.5rem; }
 .speaking-card { background: var(--bg); padding: 1.75rem 2rem; border-left: 2px solid transparent; transition: border-color 0.2s, background 0.2s; }
 .speaking-card:hover { border-left-color: var(--teal); background: var(--bg2); }
