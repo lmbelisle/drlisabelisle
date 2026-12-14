@@ -29,7 +29,7 @@ nav { position: sticky; top: 0; background: var(--bg); border-bottom: 0.5px soli
 .nav-group-label.active { border-bottom: 1px solid var(--gold); padding-bottom: 2px; }
 .nav-sub { display: none; position: absolute; top: 100%; left: -1.1rem; min-width: 15rem; list-style: none; background: var(--bg); border: 0.5px solid var(--bd); padding: 0.9rem 1.1rem; z-index: 200; }
 .nav-sub li + li { margin-top: 0.8rem; }
-.nav-group:hover > .nav-sub, .nav-group:focus-within > .nav-sub, .nav-group.open > .nav-sub { display: block; }
+.nav-group:not(.dismissed):hover > .nav-sub, .nav-group:not(.dismissed):focus-within > .nav-sub, .nav-group.open > .nav-sub { display: block; }
 /* Below 860px the five items and the name no longer fit on one line: use the menu button, with each group's list shown in place. */
 @media (max-width: 860px) {
   .nav-links { display: none; }

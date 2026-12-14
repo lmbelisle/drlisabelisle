@@ -96,23 +96,74 @@
     }, { passive: true });
     update();
   }
-  // Grouped menu: open a group on click or tap; hover and keyboard focus are handled in CSS.
-  function closeMenuGroups(except) {
-    document.querySelectorAll('.nav-group.open').forEach((g) => {
-      if (g === except) return;
-      g.classList.remove('open');
-      const b = g.querySelector('.nav-group-label');
-      if (b) b.setAttribute('aria-expanded', 'false');
+
+  const toggle = document.getElementById('nav-toggle');
+  const links = document.getElementById('nav-links');
+  if (!toggle || !links) return;
+
+  // The links are absolutely positioned on phones. Put them next in tab order.
+  links.before(toggle);
+  toggle.setAttribute('aria-controls', links.id);
+  const phone = matchMedia('(max-width: 860px)');
+  const groups = [...links.querySelectorAll('.nav-group')];
+
+  function syncMenu() {
+    const expanded = phone.matches && links.classList.contains('open');
+    toggle.setAttribute('aria-expanded', String(expanded));
+    groups.forEach(group => {
+      const label = group.querySelector('.nav-group-label');
+      // Mobile group headings are static, with all links already visible.
+      label.tabIndex = phone.matches ? -1 : 0;
+      const visible = phone.matches ? expanded :
+        getComputedStyle(group.querySelector('.nav-sub')).display !== 'none';
+      label.setAttribute('aria-expanded', String(visible));
     });
   }
-  document.addEventListener('click', (e) => {
-    const label = e.target.closest ? e.target.closest('.nav-group-label') : null;
-    if (!label) { closeMenuGroups(null); return; }
-    const group = label.parentElement;
-    const willOpen = !group.classList.contains('open');
-    closeMenuGroups(group);
-    group.classList.toggle('open', willOpen);
-    label.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+
+  // Each page's inline click handler toggles .open before this deferred script.
+  toggle.addEventListener('click', syncMenu);
+  phone.addEventListener('change', () => {
+    links.classList.remove('open');
+    groups.forEach(group => group.classList.remove('open', 'dismissed'));
+    syncMenu();
   });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenuGroups(null); });
+
+  groups.forEach(group => {
+    const label = group.querySelector('.nav-group-label');
+    label.addEventListener('click', () => {
+      if (phone.matches) return;
+      const open = group.classList.toggle('open');
+      group.classList.toggle('dismissed', !open);
+      syncMenu();
+    });
+    group.addEventListener('focusout', event => {
+      if (!group.contains(event.relatedTarget)) {
+        group.classList.remove('open', 'dismissed');
+        queueMicrotask(syncMenu);
+      }
+    });
+    group.addEventListener('focusin', syncMenu);
+    group.addEventListener('mouseenter', syncMenu);
+    group.addEventListener('mouseleave', () => {
+      if (!group.matches(':focus-within')) group.classList.remove('dismissed');
+      syncMenu();
+    });
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    if (phone.matches && links.classList.contains('open')) {
+      links.classList.remove('open');
+      toggle.focus();
+    } else if (!phone.matches) {
+      const group = groups.find(g => g.contains(document.activeElement)) ||
+        groups.find(g => g.matches(':hover'));
+      if (!group) return;
+      group.classList.remove('open');
+      group.classList.add('dismissed');
+      group.querySelector('.nav-group-label').focus();
+    }
+    syncMenu();
+  });
+  syncMenu();
 })();
