@@ -229,6 +229,8 @@ youve-asked-ai-a-health-question.html | 69! / 227! | – | WebPage, MedicalWebPa
 
 ## G. House style
 
+**Certain · low · needs Lisa.** writing.html:1335–1338 describes the same dock photo as “Summer evening” in alt text and “Summer morning” in its caption. Verify the time or omit it in both.
+
 **Certain match · low · needs Lisa** for wording, punctuation and price candidates below. **Unsure · medium · needs Lisa** for possible employer references. Verify the relationship before editing. Many are about other people, teaching, original quotations or historical publications. Dollar amounts may be narrative, not offers. Preserve accurate originals and intentional patient prices. Review flagged sentences with Lisa and change approved wording at its source, including Airtable where applicable. No leadership fee found. The register includes visible text, descriptions, alternative text and the two AI files, with duplicates within each file suppressed. Sentence boundaries are approximate. Sentence-opening And and But were screened only on root pages and AI files to avoid treating conversational starts in archived material as editorial defects. No verified roster of former employers was available.
 
 
