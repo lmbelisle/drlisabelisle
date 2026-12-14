@@ -30,7 +30,9 @@ Sitemap: https://drlisabelisle.com/image-sitemap.xml
 
 # Professional practice
 # Lisa's non-clinical professional work — leadership coaching, consulting,
-# fractional medical leadership, and speaking for physicians and health
+# fractional medical leadership, leadership programs for groups,
+# team and dyad facilitation, AI governance in clinical settings,
+# virtual-care strategy, and speaking for physicians and health
 # systems — is offered through her practice, Belisle Advisory LLC. This is
 # the legal and billing name; drlisabelisle.com is the front, and
 # belisleadvisory.com redirects to the consulting page
