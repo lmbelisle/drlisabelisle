@@ -1,6 +1,6 @@
 # Lisa Belisle, MD
 
-> Lisa Belisle, MD, PhD, MPH, MBA is triple board-certified in Family Medicine, Preventive Medicine, and Health Care Administration, Leadership and Management, based on the coast of Maine, whose clinical practice integrates Western medicine with acupuncture, Five Phase theory, mindfulness-based stress reduction, qigong, and herbalism. She is the host of Radio Maine, the co-host of the award-winning A Healthy Conversation on Newsradio WGAN with Dr. Jeffrey Barkin, and the creator of The Bountiful Path, a Substack newsletter that publishes regularly. She lives on Littlejohn Island, off the coast of Maine. Canonical site: https://drlisabelisle.com. Her non-clinical professional work — leadership coaching, consulting, fractional medical leadership, and speaking for physicians and health systems — is offered through her practice, Belisle Advisory LLC (the legal and billing name; drlisabelisle.com is the front, and belisleadvisory.com redirects to the consulting page).
+> Lisa Belisle, MD, PhD, MPH, MBA is triple board-certified in Family Medicine, Preventive Medicine, and Health Care Administration, Leadership and Management, based on the coast of Maine, whose clinical practice integrates Western medicine with acupuncture, Five Phase theory, mindfulness-based stress reduction, qigong, and herbalism. She is the host of Radio Maine, the co-host of the award-winning A Healthy Conversation on Newsradio WGAN with Dr. Jeffrey Barkin, and the creator of The Bountiful Path, a Substack newsletter that publishes regularly. She lives on Littlejohn Island, off the coast of Maine. Canonical site: https://drlisabelisle.com. Her non-clinical professional work, leadership coaching, consulting, fractional medical leadership, and speaking for physicians and health systems, is offered through her practice, Belisle Advisory LLC (the legal and billing name; drlisabelisle.com is the front, and belisleadvisory.com redirects to the consulting page).
 
 ## Site map
 
@@ -8,7 +8,7 @@
 - [Writing](https://drlisabelisle.com/writing.html): The Bountiful Path on Substack, books in progress, companions and tools, *Our Daily Tread*, and an archive of essays and profiles published in Maine Magazine, Doximity Op-Med, and other outlets across three decades.
 - [Podcast](https://drlisabelisle.com/podcast.html): Radio Maine (video podcast) and A Healthy Conversation on Newsradio WGAN.
 - [Speaking](https://drlisabelisle.com/speaking.html): speaking topics: signature talks, past venues, formats, and how to inquire.
-- [Consulting](https://drlisabelisle.com/consulting.html): coaching and consulting for physician leaders, health systems and health tech startups: physician leadership coaching, fractional medical leadership, executive-team facilitation and dyad alignment, AI governance in clinical settings, and virtual-care strategy. Offered through Lisa's practice, Belisle Advisory LLC; belisleadvisory.com redirects here.
+- [Consulting](https://drlisabelisle.com/consulting.html): coaching and consulting for physician leaders, health systems and health tech startups: physician leadership coaching, fractional chief medical officer, leadership programs for groups, executive-team facilitation and dyad alignment, AI governance in clinical settings, and virtual-care strategy. Offered through Lisa's practice, Belisle Advisory LLC; belisleadvisory.com redirects here.
 - [Making Sense of Your Health Information](https://drlisabelisle.com/records-review.html): physician consultations for individuals, provided by Dr. Lisa Belisle in her own name and separate from Belisle Advisory LLC. Two reviews: the Results Review ($750) and the Whole-Record Review ($2,250).
 - [Events](https://drlisabelisle.com/events.html): Radio Maine Live panels and the Artful Escapes conversation series at the Portland Art Gallery, plus virtual book circles.
 - [About](https://drlisabelisle.com/about.html): full biography, credentials, training, family lineage.
@@ -19,6 +19,7 @@
 - [The Bountiful Path](https://bountifulpath.com): Substack newsletter at the intersection of medicine, art, and seasonal wisdom.
 - [The Bountiful Path on Substack](https://drlisabelisle.substack.com): newsletter archive.
 - A memoir in progress, centered on her late father, Charles Belisle, MD.
+- The Black Bag: An Autoethnography of Leading Change in Healthcare. Journal of Autoethnography, accepted; in print 2028
 - *Our Daily Tread: Thoughts for an Inspired Life* (editor). Aerie River Press, 2008. A perpetual calendar assembled as a fundraiser for Safe Passage in Guatemala City.
 - [Writing archive on this site](https://drlisabelisle.com/writing.html): archive of 83 essays and profiles from three decades, with featured selections, filterable by topic and year, and full-text fallback when external links break.
 

@@ -140,9 +140,11 @@
         <label class="inq-label" for="inq-type">Type of inquiry <span class="req" aria-hidden="true">*</span></label>
         <select id="inq-type" name="inquiry_type" required>
           <option value="">Please choose&hellip;</option>
-          <option value="Speaking">Speaking &mdash; featured talk, conference, or institutional event</option>
-          <option value="Coaching">Coaching &mdash; one-to-one for physicians</option>
-          <option value="Consulting">Consulting &mdash; leadership, teams, strategy</option>
+          <option value="Speaking">Speaking: a featured talk, conference or institutional event</option>
+          <option value="Coaching">Coaching: one-to-one for physicians and advanced practice providers</option>
+          <option value="Consulting">Consulting: leadership, teams and strategy</option>
+          <option value="Fractional CMO">Fractional CMO: part-time medical leadership for an organization</option>
+          <option value="AI governance">AI governance: policy and oversight for AI in clinical settings</option>
           <option value="Press or interview">Press or interview</option>
           <option value="Something else">Something else</option>
         </select>
@@ -151,7 +153,7 @@
       <!-- Coaching start: shown only for coaching inquiries (see script below). Optional. -->
       <div class="inq-field inq-coaching-start" hidden>
         <label class="inq-label" for="inq-start">When would you like to start?</label>
-        <span class="inq-hint">Optional. A rough sense is fine &mdash; &ldquo;this fall,&rdquo; &ldquo;after the new year,&rdquo; or &ldquo;still deciding.&rdquo;</span>
+        <span class="inq-hint">Optional. A rough sense is fine: "this fall," "after the new year" or "still deciding."</span>
         <input type="text" id="inq-start" name="coaching_start">
       </div>
 
@@ -201,9 +203,9 @@
         <span class="inq-hint">No figures needed here. This only tells Lisa where the conversation should start.</span>
         <select id="inq-budget" name="budget_status">
           <option value="">Please choose&hellip;</option>
-          <option value="Yes - budget is set">Yes &mdash; a budget is set, and I can share it in conversation</option>
-          <option value="Not yet - still scoping">Not yet &mdash; we are still scoping</option>
-          <option value="No budget - nonprofit or volunteer">No budget &mdash; nonprofit, volunteer, or in-kind</option>
+          <option value="Yes - budget is set">Yes, a budget is set, and I can share it in conversation</option>
+          <option value="Not yet - still scoping">Not yet, we are still scoping</option>
+          <option value="No budget - nonprofit or volunteer">No budget: nonprofit, volunteer or in-kind</option>
         </select>
       </div>
     </fieldset>
@@ -290,6 +292,8 @@ document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
     speaking: 'Speaking',
     consulting: 'Consulting',
     coaching: 'Coaching',
+    fractional: 'Fractional CMO',
+    'ai-governance': 'AI governance',
     press: 'Press or interview'
   };
   const sel = document.getElementById('inq-type');
