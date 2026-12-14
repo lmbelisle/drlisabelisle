@@ -150,6 +150,17 @@
     });
   });
 
+  // Safari can click a button without focusing it, so focusout may never fire.
+  document.addEventListener('click', event => {
+    if (phone.matches) return;
+    for (const group of groups) {
+      if (group.contains(event.target) || !group.classList.contains('open')) continue;
+      group.classList.remove('open');
+      group.classList.toggle('dismissed', group.matches(':hover, :focus-within'));
+    }
+    syncMenu();
+  });
+
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
     if (phone.matches && links.classList.contains('open')) {
