@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://drlisabelisle.com/sitemap.xml
+Sitemap: https://drlisabelisle.com/image-sitemap.xml
