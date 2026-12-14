@@ -21,7 +21,7 @@
 - A memoir in progress, centered on her late father, Charles Belisle, MD.
 - The Black Bag: An Autoethnography of Leading Change in Healthcare. Journal of Autoethnography, accepted; in print 2028
 - *Our Daily Tread: Thoughts for an Inspired Life* (editor). Aerie River Press, 2008. A perpetual calendar assembled as a fundraiser for Safe Passage in Guatemala City.
-- [Writing archive on this site](https://drlisabelisle.com/writing.html): archive of 83 essays and profiles from three decades, with featured selections, filterable by topic and year, and full-text fallback when external links break.
+- [Writing archive on this site](https://drlisabelisle.com/writing.html): archive of 62 essays and profiles from three decades, with featured selections, filterable by topic and year, and full-text fallback when external links break.
 
 ## Companions
 
@@ -65,7 +65,7 @@ The following pieces were published in *Maine Magazine*, *Doximity Op-Med*, and 
 - "Building Balance" (Jun 2015): acupuncture and meditation in recovery.
 - "Hospitality for All Creatures, Great and Small" (Sep 2016): sustainability at Cape Elizabeth's Inn by the Sea.
 
-For the complete corpus (83 pieces), use the structured JSON: https://drlisabelisle.com/selected-works.json. Each entry includes title, outlet, publication date, canonical URL, Wayback backup URL, topic, audience, themes, pull quotes, and full text.
+For the complete corpus (62 pieces), use the structured JSON: https://drlisabelisle.com/selected-works.json. Each entry includes title, outlet, publication date, canonical URL, Wayback backup URL, topic, audience, themes, pull quotes, and full text.
 
 ## Broadcasting
 
