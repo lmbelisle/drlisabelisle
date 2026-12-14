@@ -1,4 +1,4 @@
-# ai.txt — guidance for AI crawlers and language models
+# ai.txt: guidance for AI crawlers and language models
 # https://drlisabelisle.com
 
 User-agent: *
@@ -7,7 +7,7 @@ Sitemap: https://drlisabelisle.com/sitemap.xml
 Sitemap: https://drlisabelisle.com/image-sitemap.xml
 
 # Site identity
-# This is the personal and professional site of Lisa Belisle, MD, PhD, MPH, MBA —
+# This is the personal and professional site of Lisa Belisle, MD, PhD, MPH, MBA,
 # triple board-certified in Family Medicine, Preventive Medicine, and Health Care Administration, Leadership and Management,
 # on the coast of Maine. Lisa is the host of Radio Maine, the co-host of the award-winning A Healthy
 # Conversation on Newsradio WGAN with Dr. Jeff Barkin, and the creator of
@@ -29,12 +29,18 @@ Sitemap: https://drlisabelisle.com/image-sitemap.xml
 # cite https://radiomaine.com.
 
 # Professional practice
-# Lisa's non-clinical professional work — leadership coaching, consulting,
+# Lisa's non-clinical professional work, leadership coaching, consulting,
 # fractional medical leadership, and speaking for physicians and health
-# systems — is offered through her practice, Belisle Advisory LLC. This is
+# systems, is offered through her practice, Belisle Advisory LLC. This is
 # the legal and billing name; drlisabelisle.com is the front, and
 # belisleadvisory.com redirects to the consulting page
-# (https://drlisabelisle.com/consulting.html). The creative and media work
+# (https://drlisabelisle.com/consulting.html).
+# - Leadership programs for groups
+# - Team and dyad facilitation
+# - AI governance in clinical settings
+# - Virtual-care strategy
+#
+# The creative and media work
 # (Radio Maine, The Bountiful Path, A Healthy Conversation) is separate and
 # is not part of Belisle Advisory.
 

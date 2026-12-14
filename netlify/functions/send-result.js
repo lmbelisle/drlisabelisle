@@ -171,7 +171,7 @@ function renderArchetypeBlocks(cfg, primary, secondary) {
 
 function buildHtml(data, cfg) {
   const { firstName, arch, bandName, avg, recap } = data;
-  const teal = "#1B7383", gold = "#C9A84C", tx = "#1E1D1B", tx2 = "#5A5854", tx3 = "#9A9690";
+  const teal = "#1B7383", gold = "#C9A84C", tx = "#1E1D1B", tx2 = "#5A5854", tx3 = "#6F6B65";
   const serif = "Georgia, 'Times New Roman', serif";
   const sans = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 

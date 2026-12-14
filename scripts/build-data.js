@@ -11,6 +11,7 @@ import { fetchSelectedWorks } from './fetch-selected-works.js';
 import { fetchFeaturedEssays } from './fetch-featured-essays.js';
 import { fetchOtwPieces } from './fetch-otw.js';
 import { writeFile } from 'node:fs/promises';
+import { writeEssayRedirects } from './essay-redirects.js';
 
 const AIRTABLE_KEY = process.env.AIRTABLE_API_KEY;
 
@@ -87,6 +88,7 @@ async function main() {
   await Promise.all([buildCopy(), buildSelectedWorks(), buildFeaturedEssays(), buildOtwPieces()]);
   // Then regenerate the static mirror pages from the freshly-fetched JSON.
   await regenerateSelectedWorksPages();
+  await writeEssayRedirects();
 }
 
 main();

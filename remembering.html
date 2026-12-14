@@ -258,24 +258,26 @@ document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
     return;
   }
 
+  // Format Airtable text after parsing the note separators. Keep URLs intact.
+  const displayText = value => escapeHTML(String(value || '').replace(/\s*\u2014\s*/g, ', '));
   const cardHTML = m => {
     const linkUrl = m.articleUrl;
-    const outlet = m.articleOutlet ? `<span class="outlet">${escapeHTML(m.articleOutlet)}</span> &nbsp;&middot;&nbsp; ` : '';
+    const outlet = m.articleOutlet ? `<span class="outlet">${displayText(m.articleOutlet)}</span> &nbsp;&middot;&nbsp; ` : '';
     const date = m.articleDate ? fmtDate(m.articleDate) : '';
     const linkRow = linkUrl
-      ? `<div class="memorial-link-row">${outlet}${date ? date + ' &nbsp;&middot;&nbsp; ' : ''}<a href="${escapeHTML(linkUrl)}" target="_blank" rel="noopener">Read &ldquo;${escapeHTML(m.articleTitle)}&rdquo; &rarr;</a></div>`
+      ? `<div class="memorial-link-row">${outlet}${date ? date + ' &nbsp;&middot;&nbsp; ' : ''}<a href="${escapeHTML(linkUrl)}" target="_blank" rel="noopener">Read &ldquo;${displayText(m.articleTitle)}&rdquo; &rarr;</a></div>`
       : `<div class="memorial-link-row">${outlet}${date}</div>`;
     const pullQuoteHTML = m.pullQuote
-      ? `<blockquote class="memorial-pullquote">&ldquo;${escapeHTML(m.pullQuote)}&rdquo;${m.pullQuoteAttribution ? `<span class="attr">${escapeHTML(m.pullQuoteAttribution)}</span>` : ''}</blockquote>`
+      ? `<blockquote class="memorial-pullquote">&ldquo;${displayText(m.pullQuote)}&rdquo;${m.pullQuoteAttribution ? `<span class="attr">${displayText(m.pullQuoteAttribution)}</span>` : ''}</blockquote>`
       : '';
     const extraLinksHTML = (m.extraLinks && m.extraLinks.length)
-      ? `<div class="memorial-extra-links"><span class="label">Listen and learn more</span>${m.extraLinks.map(l => `<div>${l.kind === 'lmr' ? '<span class="lmr-tag">Love Maine Radio</span>' : ''}<a href="${escapeHTML(l.url)}" target="_blank" rel="noopener">${escapeHTML(l.label)} &rarr;</a></div>`).join('')}</div>`
+      ? `<div class="memorial-extra-links"><span class="label">Listen and learn more</span>${m.extraLinks.map(l => `<div>${l.kind === 'lmr' ? '<span class="lmr-tag">Love Maine Radio</span>' : ''}<a href="${escapeHTML(l.url)}" target="_blank" rel="noopener">${displayText(l.label)} &rarr;</a></div>`).join('')}</div>`
       : '';
     return `
       <article class="memorial">
-        <h2 class="memorial-name">${escapeHTML(m.name)}</h2>
-        <div class="memorial-lifespan">${escapeHTML(m.lifespan)}</div>
-        <p class="memorial-bio">${escapeHTML(m.bio)}</p>
+        <h2 class="memorial-name">${displayText(m.name)}</h2>
+        <div class="memorial-lifespan">${displayText(m.lifespan)}</div>
+        <p class="memorial-bio">${displayText(m.bio)}</p>
         ${pullQuoteHTML}
         ${linkRow}
         ${extraLinksHTML}

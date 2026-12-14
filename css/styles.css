@@ -1,5 +1,5 @@
 :root {
-  --bg: #FEFCF9; --bg2: #F0EDE7; --tx: #1E1D1B; --tx2: #5A5854; --tx3: #9A9690;
+  --bg: #FEFCF9; --bg2: #F0EDE7; --tx: #1E1D1B; --tx2: #5A5854; --tx3: #6F6B65;
   --bd: rgba(30,29,27,0.11); --bd2: rgba(30,29,27,0.22);
   --teal: #1B7383; --teal-dark: #145F6E; --gold: #C9A84C;
   --serif: 'Cormorant Garamond', Georgia, serif;
@@ -239,7 +239,7 @@ footer { padding: 2.5rem 0; border-top: 0.5px solid var(--bd); background: var(-
   font-family: 'Inter', sans-serif;
   font-size: 0.74rem; font-weight: 500;
   letter-spacing: 0.22em; text-transform: uppercase;
-  color: #9A9690;
+  color: #6F6B65;
   margin: 0 0 1.4rem;
 }
 .eco-footer-wordmark {
@@ -263,7 +263,7 @@ footer { padding: 2.5rem 0; border-top: 0.5px solid var(--bd); background: var(-
   font-family: 'Inter', sans-serif;
   font-size: 0.68rem; font-weight: 500;
   letter-spacing: 0.12em; text-transform: uppercase;
-  color: #9A9690; margin-bottom: 0.2rem;
+  color: #6F6B65; margin-bottom: 0.2rem;
 }
 .eco-sibling-name {
   display: block;
@@ -281,7 +281,7 @@ footer { padding: 2.5rem 0; border-top: 0.5px solid var(--bd); background: var(-
   width: 32px; height: 32px;
   display: inline-flex; align-items: center; justify-content: center;
   background: transparent; border: none; border-radius: 50%;
-  color: #9A9690;
+  color: #6F6B65;
   transition: color 150ms ease;
   text-decoration: none;
 }
@@ -313,7 +313,7 @@ footer { padding: 2.5rem 0; border-top: 0.5px solid var(--bd); background: var(-
   display: flex; align-items: center; justify-content: space-between;
   gap: 1.5rem; flex-wrap: wrap;
   font-family: 'Inter', sans-serif; font-size: 0.74rem; font-weight: 400;
-  color: #9A9690;
+  color: #6F6B65;
 }
 @media (max-width: 800px) {
   .eco-footer-grid {
@@ -1048,7 +1048,7 @@ html[data-reading-progress] body::before {
 .cross-site-banner p {
   font-family: 'Inter', sans-serif;
   font-size: 0.82rem;
-  color: #9A9690;
+  color: #6F6B65;
   font-weight: 300;
   letter-spacing: 0.03em;
   margin: 0;

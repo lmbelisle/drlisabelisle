@@ -21,15 +21,12 @@
 - A memoir in progress, centered on her late father, Charles Belisle, MD.
 - The Black Bag: An Autoethnography of Leading Change in Healthcare. Journal of Autoethnography, accepted; in print 2028
 - *Our Daily Tread: Thoughts for an Inspired Life* (editor). Aerie River Press, 2008. A perpetual calendar assembled as a fundraiser for Safe Passage in Guatemala City.
-- [Writing archive on this site](https://drlisabelisle.com/writing.html): archive of 83 essays and profiles from three decades, with featured selections, filterable by topic and year, and full-text fallback when external links break.
+- [Writing archive on this site](https://drlisabelisle.com/writing.html): archive of 62 essays and profiles from three decades, with featured selections, filterable by topic and year, and full-text fallback when external links break.
 
 ## Companions
 
-Tools and teachings that move the writing from the page into daily practice. Catalog: https://bountifulpath.com/companions.html. All products on Podia at https://bountifulpath.podia.com.
+Tools and teachings that move the writing from the page into daily practice. Catalog: https://bountifulpath.com/companions.html.
 
-- **The Life That's Asking to Be Lived** ($49): a five-lesson self-paced course grounded in medicine and seasonal wisdom. Includes the Spring and Summer Seasonal Reflection toolkits and two web companions (Life Tending Card and Season Wheel). Free for Bountiful Path paid subscribers with the coupon code `BPSUBSTACK` at checkout. Podia: https://bountifulpath.podia.com/the-life-thats-asking-to-be-lived.
-- **Spring Seasonal Reflection** (free): a field-guide PDF for the Wood phase of Chinese medicine, paired with the Spring web companion at https://spring.bountifulpath.com. Podia: https://bountifulpath.podia.com/bountiful-path-spring-seasonal-reflection.
-- **Summer Seasonal Reflection** (free): a field-guide PDF for the Fire phase, paired with the Summer web companion at https://summer.bountifulpath.com. Podia: https://bountifulpath.podia.com/summer-seasonal-reflection.
 - **Shape of Your Days**: a reflective writing companion at https://companions.bountifulpath.com. You answer a series of questions about the chapters and seasons of your life; the companion writes back a literary reflection. Nothing entered is stored. Available to Bountiful Path subscribers; the link and password are carried in the welcome email when readers subscribe at https://drlisabelisle.substack.com/subscribe.
 
 ### Selected published writing (2014–2024)
@@ -68,7 +65,7 @@ The following pieces were published in *Maine Magazine*, *Doximity Op-Med*, and 
 - "Building Balance" (Jun 2015): acupuncture and meditation in recovery.
 - "Hospitality for All Creatures, Great and Small" (Sep 2016): sustainability at Cape Elizabeth's Inn by the Sea.
 
-For the complete corpus (83 pieces), use the structured JSON: https://drlisabelisle.com/selected-works.json. Each entry includes title, outlet, publication date, canonical URL, Wayback backup URL, topic, audience, themes, pull quotes, and full text.
+For the complete corpus (62 pieces), use the structured JSON: https://drlisabelisle.com/selected-works.json. Each entry includes title, outlet, publication date, canonical URL, Wayback backup URL, topic, audience, themes, pull quotes, and full text.
 
 ## Broadcasting
 

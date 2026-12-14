@@ -184,7 +184,7 @@ The site is Lisa's professional voice. Treat copy with more care than code.
 
 ## File naming for new documents
 
-New notes, reports or reviews you add to the repo use Lisa's naming pattern:
+New notes, reports or reviews go in `docs/` and use Lisa's naming pattern:
 `LDR | YYYY-MM-DD | Description.md`. For example:
 `LDR | 2026-12-15 | Accessibility Review.md`. Code files and standard files
 (README.md, AGENTS.md, netlify.toml) keep their normal names.
